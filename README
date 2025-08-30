@@ -1,0 +1,39 @@
+#  Library API
+
+A simple RESTful API for managing books and borrowings, built with **Node.js**, **Express**, and **MongoDB**.  
+The API supports **authentication**, **authorization**, and **file uploads** for book covers.
+
+---
+
+##  Features
+
+- User authentication (JWT-based).
+- Role-based authorization (Admin / User).
+- Manage books (CRUD operations).
+- Borrow and return books.
+- File upload for book covers.
+- API documentation with Swagger.
+
+---
+
+##  Tech Stack
+
+- **Backend**: Node.js, Express.js  
+- **Database**: MongoDB (Mongoose ODM)  
+- **Authentication**: JWT  
+- **File Upload**: Multer  
+
+
+---
+
+## 📂 Project Structure
+ibrary-API/
+├── controllers/ # Route logic
+├── middlewares/ # Auth & upload middleware
+├── models/ # Mongoose schemas
+├── routes/ # API routes
+├── uploads/ # Uploaded book covers
+├── swagger.js # Swagger config
+├── index.js # Entry point
+└── README.md
+
